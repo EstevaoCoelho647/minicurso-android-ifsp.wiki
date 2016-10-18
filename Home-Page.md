@@ -32,7 +32,7 @@
 * **local.properties** Configurações locais do projeto.
 
  # Arquivos do módulo App:
-* **Classe R**: Classe que contém constantes
+![](C:\Users\Adenilson\Desktop\estrutura-app.png)
 
 
 
