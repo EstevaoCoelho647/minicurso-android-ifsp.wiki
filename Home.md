@@ -1,1 +1,1 @@
-# ### Bem-vindo ao minicurso **Introdução ao desenvolvimento Android**
+Bem-vindo ao minicurso **Introdução ao desenvolvimento Android**
