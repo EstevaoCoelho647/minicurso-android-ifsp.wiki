@@ -32,7 +32,7 @@
 * **local.properties** Configurações locais do projeto.
 
  # Arquivos do módulo App:
-![](C:\Users\Adenilson\Desktop\estrutura-app.png)
+* https://drive.google.com/open?id=0BxgGgf2nAVqObTREV19zX0otWXM
 
 
 
